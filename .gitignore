@@ -79,3 +79,6 @@ Desktop.ini
 
 # Nested CDT repo - excluded from this repository
 CDT/
+
+# Local config with secrets (template in .env)
+include/project_config.h
