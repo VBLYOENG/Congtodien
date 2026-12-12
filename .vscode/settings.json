@@ -1,0 +1,35 @@
+{
+    "files.associations": {
+        "array": "cpp",
+        "deque": "cpp",
+        "list": "cpp",
+        "string": "cpp",
+        "unordered_map": "cpp",
+        "unordered_set": "cpp",
+        "vector": "cpp",
+        "string_view": "cpp",
+        "initializer_list": "cpp",
+        "regex": "cpp",
+        "*.tcc": "cpp",
+        "cstring": "cpp",
+        "algorithm": "cpp",
+        "cmath": "cpp",
+        "condition_variable": "cpp",
+        "cstddef": "cpp",
+        "optional": "cpp",
+        "limits": "cpp",
+        "memory": "cpp",
+        "new": "cpp",
+        "functional": "cpp",
+        "type_traits": "cpp"
+    },
+    "cmake.sourceDirectory": "D:/WorkSpace/Nhung/CDT/CTD_V1/lib/heap_lib",
+    "clangd.path": "D:\\ESP_IDF\\ENV\\Espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+    "clangd.arguments": [
+      "--background-index",
+      "--query-driver=**",
+      "--compile-commands-dir=c:\\Users\\user\\Downloads\\code esp-idf\\codecongtodien\\build"
+    ],
+    "idf.port": "COM4",
+    "idf.currentSetup": "D:/ESP_IDF/ENV/Espressif/frameworks/esp-idf-v5.5.6/",
+}
